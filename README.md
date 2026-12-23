@@ -30,6 +30,40 @@ CollegeBuzz digitizes traditional campus notice boards by providing dedicated po
 
 ---
 
+## Screenshots
+
+### Landing & Authentication
+![Landing Page](docs/screenshots/01_landing_page.png)
+![Login Modal](docs/screenshots/02_login_modal.png)
+
+### Admin Portal
+![Admin Dashboard](docs/screenshots/03_admin_dashboard.png)
+![Admin Approval Requests](docs/screenshots/04_admin_approvals.png)
+![Admin Notifications Management](docs/screenshots/05_admin_notifications.png)
+
+### Faculty Portal
+![Faculty Dashboard](docs/screenshots/06_faculty_dashboard.png)
+![Faculty Notifications Management](docs/screenshots/07_faculty_notifications.png)
+
+### Student Portal
+![Student Dashboard](docs/screenshots/08_student_dashboard.png)
+![Student Profile](docs/screenshots/09_student_profile.png)
+
+---
+
+## Architecture & Diagrams
+
+### Data Flow Diagram — Level 0 (Context)
+![DFD Level 0](docs/diagrams/dfd_level_0.png)
+
+### Data Flow Diagram — Level 1
+![DFD Level 1](docs/diagrams/dfd_level_1.png)
+
+### Entity-Relationship (ER) Schema
+![ER Diagram](docs/diagrams/er_diagram.png)
+
+---
+
 ## Tech Stack
 
 * **Backend:** PHP 8.x (MySQLi)
@@ -47,6 +81,9 @@ CollegeBuzz/
 ├── db_connection.php               # Shared MySQLi connection
 ├── database/
 │   └── clgbz.sql                   # Database schema (tables: admin, faculty, student, notification)
+├── docs/
+│   ├── screenshots/                # UI screenshots of Login, Admin, Faculty & Student portals
+│   └── diagrams/                   # DFD Level 0, DFD Level 1 & ER schema diagrams
 ├── images/                         # App logo and background assets
 ├── Login/
 │   ├── login.php                   # Landing, login, registration & forgot-password modals
@@ -69,7 +106,7 @@ CollegeBuzz/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/koushiklalala/CollegeBuzz.git
+   git clone https://github.com/Koushiklalala/CollegeBuzz.git
    ```
    Place the folder inside `C:\xampp\htdocs\CollegeBuzz` (or serve directly with PHP's built-in server).
 
